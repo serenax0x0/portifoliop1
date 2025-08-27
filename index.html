@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabores da Criatividade</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+  <header class="container text-center py-5">
+    <img src="https://cdn-icons-png.flaticon.com/512/65/65589.png" alt="avatar da Chef Lúcia" class="rounded-circle shadow" width="150">
+    <h1 class="display-5 mt-3 fw-bold text-success">Ana furlan</h1>
+    <p class="lead">Receitas com arte, sabor e diversão</p>
+    <p>Sou apaixonada por transformar ingredientes simples em experiências inesquecíveis. Crio receitas com um toque artístico e ensino como fazer pratos incríveis com criatividade e amor!</p>
+
+    <div class="mt-4">
+      <span class="badge bg-warning text-dark">Doces</span>
+      <span class="badge bg-pink text-light">Confeitaria Criativa</span>
+      <span class="badge bg-success">Culinária Kids</span>
+      <span class="badge bg-danger">Comidas Temáticas</span>
+    </div>
+  </header>
+
+  <main class="container mt-5">
+    <h2 class="mb-4 text-center text-decoration-underline">Meus Projetos Gastronômicos</h2>
+    <div class="row g-4">
+      <!-- Projeto 1 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0">
+          <img src="https://cdn.awsli.com.br/600x1000/761/761999/produto/226131068d180946144.jpg" class="card-img-top" alt="Bolo Unicórnio">
+          <div class="card-body">
+            <h5 class="card-title">Bolo Mágico de Unicórnio</h5>
+            <p class="card-text">Receita criativa de bolo em camadas com cobertura colorida em degradê e recheio surpresa. Um espetáculo visual e delicioso.</p>
+            <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal1">Ver receita</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projeto 2 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnoMK7Q95lyCMtKB_NpTZ0Lf6e5nIttCkWXw&s" class="card-img-top" alt="Panquecas Divertidas">
+          <div class="card-body">
+            <h5 class="card-title">Panquecas Divertidas para Crianças</h5>
+            <p class="card-text">Receita interativa com panquecas em formatos de animais e personagens. Perfeito para envolver crianças na cozinha.</p>
+            <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal2">Ver receita</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projeto 3 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0">
+          <img src="https://img.elo7.com.br/product/zoom/4EA63F1/decoracao-festa-tropical-sao-paulo-zs-festa-tropical.jpg" class="card-img-top" alt="Mesa Temática Festa Tropical">
+          <div class="card-body">
+            <h5 class="card-title">Mesa Temática Tropical</h5>
+            <p class="card-text">Montagem de uma mesa de festa com receitas tropicais, decoração com frutas e clima de verão. Um guia visual e culinário.</p>
+            <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#modal3">Ver detalhes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal 1 -->
+  <div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title">Bolo Mágico de Unicórnio</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Aprenda a fazer esse lindo bolo com camadas coloridas, recheio surpresa e cobertura em degradê. Inclui lista de ingredientes, passo a passo e dicas de decoração criativa.</p>
+          <img src="img/bolo-unicornio.png" alt="Bolo Unicórnio" class="img-fluid">
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn btn-primary">Ver receita completa</a>
+          <a href="#" class="btn btn-outline-secondary">Código no GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title">Panquecas Divertidas para Crianças</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Uma forma divertida de ensinar culinária para crianças. A receita inclui massa de panqueca básica, corantes alimentares naturais e moldes para desenhar carinhas felizes, bichinhos e personagens.</p>
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn btn-primary">Ver receita completa</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title">Mesa Temática Tropical</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Como montar uma mesa incrível com petiscos, drinks, decoração e até playlist para uma festa tropical inesquecível. Inclui receitas de sucos naturais e espetinhos coloridos.</p>
+          
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn btn-primary">Ver guia completo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="container text-center py-5 mt-5 border-top">
+    <h4>Vamos cozinhar juntos?</h4>
+    <p>Me siga nas redes:</p>
+    
+    <a href="#"><i class="bi bi-github"></i> GitHub</a>
+    <p class="mt-4 text-muted">©️ 2025 -Ana furlan </p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
